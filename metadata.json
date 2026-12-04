@@ -1,0 +1,6 @@
+{
+  "name": "CommunityFix AI",
+  "description": "See It. Report It. Fix It Together. AI-powered community problem reporting and resolution platform.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
